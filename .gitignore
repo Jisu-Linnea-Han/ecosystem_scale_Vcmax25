@@ -1,0 +1,31 @@
+# Data and results distributed through Zenodo
+/data/*
+!/data/metadata/
+!/data/MODIS/
+
+# Selected inputs from directories that also contain other datasets
+!/data/SWC/
+/data/SWC/*
+!/data/SWC/US-MMS_FLUXNET_TDR.csv
+!/data/fluxtower/
+/data/fluxtower/*
+!/data/fluxtower/AmeriFlux/
+/data/fluxtower/AmeriFlux/*
+!/data/fluxtower/AmeriFlux/meteo_flux/
+/data/fluxtower/AmeriFlux/meteo_flux/*
+!/data/fluxtower/AmeriFlux/meteo_flux/FLUXNET/
+/data/fluxtower/AmeriFlux/meteo_flux/FLUXNET/*
+!/data/fluxtower/AmeriFlux/meteo_flux/FLUXNET/US-MMS.csv
+
+/outputs/
+/codes_and_data_for_from_fluxes_to_traits.zip
+/site_level_Vcmax25_timeseries.zip
+/zenodo_description.txt
+
+# Local notebook, Python, and macOS files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+._*
